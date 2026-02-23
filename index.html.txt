@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+ <html lang="zh-CN">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>海途航海服务平台</title>
+ <style>
+ *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto}
+ body{background:#f7f9fc;color:#1a2337}
+ .header{background:#0a2542;color:white;padding:20px 15px;text-align:center}
+ .slider{width:100%;height:280px;background:#000;position:relative;overflow:hidden;margin:20px 0}
+ .slide{width:100%;height:100%;background-size:cover;background-position:center;position:absolute;opacity:0;animation:slide 20s infinite}
+ .slide1{background-image:url(https://picsum.photos/id/1041/1600/900);animation-delay:0s}
+ .slide2{background-image:url(https://picsum.photos/id/1039/1600/900);animation-delay:4s}
+ .slide3{background-image:url(https://picsum.photos/id/1045/1600/900);animation-delay:8s}
+ .slide4{background-image:url(https://picsum.photos/id/1049/1600/900);animation-delay:12s}
+ .slide5{background-image:url(https://picsum.photos/id/1050/1600/900);animation-delay:16s}
+ @keyframes slide{0%{opacity:0}10%{opacity:1}30%{opacity:1}40%{opacity:0}100%{opacity:0}}
+ .nav{display:flex;flex-wrap:wrap;justify-content:center;background:white;box-shadow:0 2px 10px #0001;gap:10px;padding:12px}
+ .nav a{padding:10px 16px;text-decoration:none;color:#1a2337;border-radius:8px}
+ .nav a:hover{background:#eef4ff}
+ .section{max-width:1100px;margin:30px auto;padding:0 15px}
+ .card{background:white;border-radius:16px;box-shadow:0 4px 12px #0001;padding:24px;margin-bottom:20px}
+ .card h2{margin-bottom:16px;color:#0a2542}
+ .card h3{margin:16px 0 10px;color:#0a2542}
+ .slogan{font-size:28px;font-weight:700;text-align:center;margin:40px 0;color:#0a2542;line-height:1.5}
+ .form{display:flex;flex-direction:column;gap:14px;max-width:400px;margin:20px auto}
+ .form input,.form textarea{padding:12px;border:1px solid #ddd;border-radius:10px}
+ .form button{padding:12px;background:#0a2542;color:white;border:none;border-radius:10px}
+ .table{width:100%;border-collapse:collapse;margin:20px 0}
+ .table th,.table td{padding:12px;text-align:left;border-bottom:1px solid #eee}
+ .footer{text-align:center;padding:30px;background:#0a2542;color:white;margin-top:40px}
+ .ship-img{width:100%;height:200px;background-size:cover;background-position:center;border-radius:12px;margin:10px 0}
+ .img-jzx{background-image:url(https://picsum.photos/id/1041/1600/900)}
+ .img-sh{background-image:url(https://picsum.photos/id/1039/1600/900)}
+ .img-lng{background-image:url(https://picsum.photos/id/1049/1600/900)}
+ .img-yl{background-image:url(https://picsum.photos/id/1050/1600/900)}
+ .study-box{background:#f0f7ff;padding:16px;border-radius:12px;margin:10px 0}
+ .study-box h4{margin-bottom:8px;color:#0a2542}
+ .study-box p{line-height:1.6;margin:4px 0}
+ </style>
+ </head>
+ <body>
+ <div class="header">
+ <h1>海途航海服务平台</h1>
+ <p>七年在职海员 · 靠谱 · 透明 · 信任</p >
+ </div>
+ <div class="nav">
+ 首页
+ 培训介绍
+ 船型介绍
+ 工资行情
+ 航运公司
+ 注册
+ 会员中心
+ </div>
+ <div class="slider">
+ <div class="slide slide1"></div>
+ <div class="slide slide2"></div>
+ <div class="slide slide3"></div>
+ <div class="slide slide4"></div>
+ <div class="slide slide5"></div>
+ </div>
+ <div class="slogan">
+ 不是我们选择了航海<br>而是大海宽容收留了我们
+ </div>
+ <div class="section" id="home">
+ <div class="card">
+ <h2>平台介绍</h2>
+ <p>本平台由7年在职海员创办，专注水手、机工培训与上船安排，只做真实、透明、无套路服务。</p >
+ </div>
+ </div>
+ <div class="section" id="train">
+ <div class="card">
+ <h2>培训项目</h2>
+ <h3>普通培训班</h3>
+ <p>零基础可学，按海事局标准培训，培训完成协助办理证书，协助安排实习。</p >
+ <h3>定向订单班</h3>
+ <p>培训+就业一条龙，提前锁定船东，就业更稳定，优先安排内贸/远洋航线。</p >
+ </div>
+ </div>
+ <div class="section" id="ship">
+ <div class="card">
+ <h2>船型介绍（带实拍图）</h2>
+ <h3>集装箱船</h3><div class="ship-img img-jzx"></div>
+ <p>航线多、节奏快、管理规范，代表公司：马士基、中远海运、MSC</p >
+ <h3>散货船</h3><div class="ship-img img-sh"></div>
+ <p>货源稳定、全球航线，国内船东众多</p >
+ <h3>LNG船</h3><div class="ship-img img-lng"></div>
+ <p>高端船型，工资高，技术要求高</p >
+ <h3>邮轮</h3><div class="ship-img img-yl"></div>
+ <p>环境好、靠岸多、生活设施完善</p >
+ </div>
+ </div>
+ <div class="section" id="salary">
+ <div class="card">
+ <h2>内外贸工资行情（每月更新）</h2>
+ <h3>内贸航线</h3>
+ <table class="table">
+ <tr><th>职务</th><th>参考月薪</th></tr>
+ <tr><td>水手</td><td>7000-11000</td></tr>
+ <tr><td>机工</td><td>7000-11000</td></tr>
+ </table>
+ <h3>外贸远洋</h3>
+ <table class="table">
+ <tr><th>职务</th><th>参考月薪</th></tr>
+ <tr><td>水手</td><td>11000-18000</td></tr>
+ <tr><td>机工</td><td>11000-18000</td></tr>
+ </table>
+ </div>
+ </div>
+ <div class="section" id="company">
+ <div class="card">
+ <h2>全球航运公司介绍</h2>
+ <p>马士基、MSC、中远海运、达飞、赫伯罗特、长荣、现代、阳明、汉堡南美、海洋网联</p >
+ <p>国内船东：中远海运、中外运、中波轮船、福建国航、南京远洋、山东海运等</p >
+ </div>
+ </div>
+ <div class="section" id="login">
+ <div class="card">
+ <h2>学员注册（信息到你邮箱）</h2>
+ <form class="form" action="https://formspree.io/f/your-form-id" method="POST">
+ <input type="text" name="username" placeholder="姓名" required>
+ <input type="text" name="phone" placeholder="联系电话" required>
+ <input type="text" name="idcard" placeholder="身份证号" required>
+ <textarea name="info" placeholder="个人资历/证书/意向船型"></textarea>
+ <button type="submit">提交注册</button>
+ </form>
+ </div>
+ </div>
+ <div class="section" id="vip">
+ <div class="card">
+ <h2>会员申请</h2>
+ <form class="form" action="https://formspree.io/f/your-form-id" method="POST">
+ <input type="text" name="vip_name" placeholder="姓名" required>
+ <input type="text" name="vip_idcard" placeholder="身份证号" required>
+ <button type="submit">提交审核</button>
+ </form>
+ </div>
+ <div class="card">
+ <h2>会员专属学习资料（全套整理）</h2>
+ <div class="study-box"><h4>✅ 海员避坑指南</h4><p>防黑中介、防乱收费、防虚假船东、防无证培训</p ></div>
+ <div class="study-box"><h4>✅ 上船流程（内贸+远洋分开）</h4><p>报名→体检→培训→考试→办证→上船→实习→换证</p ></div>
+ <div class="study-box"><h4>✅ 上船必备物品</h4><p>证件、生活用品、劳保用品、药品、现金、银行卡</p ></div>
+ <div class="study-box"><h4>🌊 水手全套学习资料</h4><p>• 全国通用题库+答案<br>• 实操评分标准<br>• 绳结、操舵、带缆、除锈、涂漆<br>• 消防、救生、应急</p ></div>
+ <div class="study-box"><h4>⚙️ 机工全套学习资料</h4><p>• 全国通用题库+答案<br>• 机工实操评分标准<br>• 主机、辅机、管系、阀件<br>• 拆装、保养、巡检、安全操作</p ></div>
+ </div>
+ </div>
+ <div class="footer">
+ <p>海途航海服务平台 © 七年海员创办 · 真实靠谱</p >
+ </div>
+ </body>
+ </html>
